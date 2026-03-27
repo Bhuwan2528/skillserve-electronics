@@ -11,21 +11,21 @@ import "aos/dist/aos.css";
 const fallbackChoose = [
   {
     image: "https://media.istockphoto.com/id/1919863292/photo/e-learning-education-internet-lessons-and-online-learning-with-webinars-video-tutorials.jpg?s=612x612&w=0&k=20&c=zWAqp6FGH-zm6b0Os_CssxubtrgKh1MyFeMgelFZbOg=",
-    title: "Learn What Companies Actually Hire For",
+    title: "Learn What Electronics & Robotics Industry Actually Needs",
     description:
-      "At SkillServe, this course is designed around real Electric Vehicle industry needs, not just theory. You learn battery systems, motor & controller working, wiring, diagnostics, and servicing exactly the way EV workshops and companies expect. The goal is simple: make you job-ready from day one with practical, in-demand skills.",
+      "At SkillServe, this course is designed around real industry requirements, not just theory. You learn electronic circuits, microcontrollers, sensors, and robotics systems exactly the way companies expect. The focus is on building strong practical knowledge so you become job-ready from day one with skills that are directly used in real electronics and automation projects.",
   },
   {
     image: "https://media.istockphoto.com/id/1294339664/photo/on-the-desk-personal-computer-showing-infrastructure-system-control-on-its-display-in.jpg?s=612x612&w=0&k=20&c=s9ZiRPmFKxRBdRu2EAeh-HI_m7YSVd8TxLzXyJpMoU0=",
-    title: "Work on Real EV Systems, Not Just Theory",
+    title: "Work on Real Circuits & Robotics Projects",
     description:
-      "SkillServe follows a practical-first approach where you learn by working on real electric vehicles and components. From batteries and controllers to full system diagnostics, you get hands-on experience through live practice and workshop sessions. This builds confidence and prepares you for real EV service and maintenance environments."
+      "SkillServe follows a practical-first approach where you learn by building real electronic circuits and robotic systems. From assembling components and programming microcontrollers to interfacing sensors and developing working robots, you gain hands-on experience through live practice and real-world projects. This builds confidence and prepares you for actual electronics and robotics environments.",
   },
   {
     image: "https://t3.ftcdn.net/jpg/02/76/26/88/360_F_276268861_Y4ZHLZuZoXVkrXsjaHkaJn7xbE57dz81.jpg",
-    title: "Get Certified, Skilled & Job-Ready Faster",
+    title: "Get Certified, Skilled & Industry-Ready Faster",
     description:
-      "With NSQF-aligned training, you gain both practical skills and recognized certification that adds real value to your career. Along with hands-on experience and industry-relevant training, you become ready to work in EV workshops, service centers, and companies, helping you move faster from learning to earning."
+      "With NSQF-aligned training, you gain both practical skills and a recognized certification that adds real value to your career. Along with hands-on projects, exposure to embedded systems and robotics, and industry-relevant workflows, you become ready to work in electronics companies, automation industries, and robotics-based roles. This course helps you move faster from learning to earning with confidence and professional-level skills.",
   }
 ];
 
